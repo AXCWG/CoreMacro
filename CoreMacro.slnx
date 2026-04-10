@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CoreMacro.Avalonia/CoreMacro.Avalonia.csproj" />
+  <Project Path="CoreMacro.Core/CoreMacro.Core.csproj" />
+  <Project Path="CoreMacro.Tests/CoreMacro.Tests.csproj" />
+</Solution>
