@@ -10,7 +10,6 @@ public record ActSeries
 {
     public long Id { get; set; }
     public required string Name { get; set; }
-    
     public required List<Act> Acts { get; set; }
     public bool Loop { get; set; }
     /// <summary>
